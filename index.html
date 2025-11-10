@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demas Restaurant - El mejor restaurante con cocina exquisita. Reserva tu mesa ahora.">
+    <meta name="keywords" content="restaurante, comida, reserva, Demas, restaurante elegante">
+    <title>Demas - El Mejor Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Demas</h1>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="icon">📞</span>
+                        <span>+34 624703270</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">✉️</span>
+                        <span>amadoufam24@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="icon">🕐</span>
+                        <span>Lun - Dom: 8:00AM - 9:00PM</span>
+                    </div>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Inicio</a></li>
+                    <li><a href="#about" class="nav-link">Nosotros</a></li>
+                    <li><a href="#menu" class="nav-link">Menú</a></li>
+                    <li><a href="#stories" class="nav-link">Historias</a></li>
+                    <li><a href="#contact" class="nav-link">Contacto</a></li>
+                    <li><a href="#booking" class="nav-link btn-book">Reservar Mesa</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">EL MEJOR RESTAURANTE</p>
+            <h2 class="hero-title">Demas</h2>
+            <p class="hero-subtitle">Una experiencia culinaria inolvidable</p>
+            <a href="#booking" class="btn-hero">Reservar Mesa</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desliza para explorar</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Signature Dishes Section -->
+    <section class="signature-dishes" id="menu-preview">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tagline">Platos Estrella</p>
+                <h2 class="section-title">Nuestros Especiales</h2>
+            </div>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&h=600&fit=crop" alt="Carne a la Parrilla con Papas">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Carne a la Parrilla con Papas</h3>
+                        <p class="dish-ingredients">Carne, Papas, Arroz, Tomate</p>
+                        <p class="dish-description">Tierna carne a la parrilla acompañada de papas doradas y arroz aromático.</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d2aa30c8af?w=800&h=600&fit=crop" alt="Langosta al Vapor">
+                    </div>
+                    <div class="dish-content">
+                        <h3>Langosta al Vapor</h3>
+                        <p class="dish-ingredients">Langosta, Limón, Mantequilla, Hierbas</p>
+                        <p class="dish-description">Langosta fresca cocida al vapor con mantequilla aromatizada.</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <div class="dish-placeholder">🍝</div>
+                    </div>
+                    <div class="dish-content">
+                        <h3>Pasta Artesanal</h3>
+                        <p class="dish-ingredients">Pasta, Queso, Albahaca, Tomate</p>
+                        <p class="dish-description">Pasta fresca hecha a mano con salsa de tomate y queso premium.</p>
+                    </div>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-image">
+                        <div class="dish-placeholder">🥩</div>
+                    </div>
+                    <div class="dish-content">
+                        <h3>Filete Mignon</h3>
+                        <p class="dish-ingredients">Filete, Vino, Salsa, Vegetales</p>
+                        <p class="dish-description">Filete premium cocido a la perfección con salsa de vino tinto.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#menu" class="btn-secondary">Ver Menú Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="section-tagline">Nuestra Historia</p>
+                    <h2 class="section-title">Bienvenido a Demas</h2>
+                    <p class="about-description">
+                        Desde 1995, Demas ha sido sinónimo de excelencia culinaria y hospitalidad excepcional. 
+                        Nuestro chef ejecutivo combina técnicas tradicionales con innovación moderna para crear 
+                        platos que deleitan todos los sentidos.
+                    </p>
+                    <p class="about-description">
+                        Utilizamos solo los ingredientes más frescos y de la más alta calidad, muchos de los cuales 
+                        provienen de productores locales. Cada plato cuenta una historia y cada comida es una 
+                        experiencia memorable.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>25+</h3>
+                            <p>Años de Experiencia</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50,000+</h3>
+                            <p>Clientes Satisfechos</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p>Platos Únicos</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">👨‍🍳</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Section -->
+    <section class="full-menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tagline">Nuestro Menú</p>
+                <h2 class="section-title">Explora Nuestras Delicias</h2>
+            </div>
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="appetizers">Entradas</button>
+                <button class="menu-category-btn" data-category="mains">Platos Principales</button>
+                <button class="menu-category-btn" data-category="desserts">Postres</button>
+                <button class="menu-category-btn" data-category="drinks">Bebidas</button>
+            </div>
+            <div class="menu-items">
+                <!-- Appetizers -->
+                <div class="menu-category-content active" id="appetizers">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Bruschetta Clásica</h3>
+                            <p>Pan tostado con tomate fresco, ajo, albahaca y aceite de oliva</p>
+                        </div>
+                        <span class="menu-price">$12</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Ostras Frescas</h3>
+                            <p>Ostras del día servidas con limón y mignonette</p>
+                        </div>
+                        <span class="menu-price">$18</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Foie Gras</h3>
+                            <p>Foie gras con compota de higos y pan brioche</p>
+                        </div>
+                        <span class="menu-price">$24</span>
+                    </div>
+                </div>
+                <!-- Mains -->
+                <div class="menu-category-content" id="mains">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Carne a la Parrilla con Papas</h3>
+                            <p>Carne premium a la parrilla, papas doradas, arroz y tomates asados</p>
+                        </div>
+                        <span class="menu-price">$32</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Salmón a la Parrilla</h3>
+                            <p>Salmón salvaje con verduras de temporada y salsa de eneldo</p>
+                        </div>
+                        <span class="menu-price">$28</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Risotto de Champiñones</h3>
+                            <p>Arroz arborio cremoso con champiñones mixtos y parmesano</p>
+                        </div>
+                        <span class="menu-price">$22</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Filete Mignon</h3>
+                            <p>Filete premium con salsa de vino tinto y guarnición de vegetales</p>
+                        </div>
+                        <span class="menu-price">$45</span>
+                    </div>
+                </div>
+                <!-- Desserts -->
+                <div class="menu-category-content" id="desserts">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Tiramisú Casero</h3>
+                            <p>Postre italiano clásico con café y cacao</p>
+                        </div>
+                        <span class="menu-price">$10</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Crème Brûlée</h3>
+                            <p>Crema caramelizada con vainilla de Madagascar</p>
+                        </div>
+                        <span class="menu-price">$9</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Tarta de Chocolate</h3>
+                            <p>Tarta de chocolate negro con helado de vainilla</p>
+                        </div>
+                        <span class="menu-price">$11</span>
+                    </div>
+                </div>
+                <!-- Drinks -->
+                <div class="menu-category-content" id="drinks">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Vino Tinto - Reserva</h3>
+                            <p>Selección de vinos tintos premium</p>
+                        </div>
+                        <span class="menu-price">$15-45</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cóctel Signature</h3>
+                            <p>Cóctel exclusivo del chef con ingredientes premium</p>
+                        </div>
+                        <span class="menu-price">$14</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cerveza Artesanal</h3>
+                            <p>Selección de cervezas artesanales locales</p>
+                        </div>
+                        <span class="menu-price">$8</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="#" class="btn-secondary" onclick="alert('Descarga de menú PDF próximamente')">Descargar Menú PDF</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stories/Blog Section -->
+    <section class="stories" id="stories">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tagline">Nuestras Historias</p>
+                <h2 class="section-title">Momentos Especiales</h2>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-image">
+                        <div class="story-placeholder">📸</div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-date">15 Marzo 2024</span>
+                        <h3>Noche de Vinos Especial</h3>
+                        <p>Únete a nosotros para una experiencia única de degustación de vinos con nuestro sommelier.</p>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <div class="story-placeholder">🎉</div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-date">10 Marzo 2024</span>
+                        <h3>Menú de Temporada de Primavera</h3>
+                        <p>Descubre nuestros nuevos platos inspirados en los sabores frescos de la primavera.</p>
+                    </div>
+                </div>
+                <div class="story-card">
+                    <div class="story-image">
+                        <div class="story-placeholder">👨‍🍳</div>
+                    </div>
+                    <div class="story-content">
+                        <span class="story-date">5 Marzo 2024</span>
+                        <h3>Clase de Cocina con el Chef</h3>
+                        <p>Aprende las técnicas secretas de nuestro chef en nuestras clases mensuales de cocina.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-form-container">
+                    <div class="section-header">
+                        <p class="section-tagline">Reserva Tu Mesa</p>
+                        <h2 class="section-title">Reserva Ahora</h2>
+                        <p class="booking-subtitle">Asegura tu lugar para una experiencia culinaria inolvidable</p>
+                    </div>
+                    <form class="booking-form" id="bookingForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Fecha</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Hora</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Personas</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="1">1 Persona</option>
+                                    <option value="2">2 Personas</option>
+                                    <option value="3">3 Personas</option>
+                                    <option value="4">4 Personas</option>
+                                    <option value="5">5 Personas</option>
+                                    <option value="6">6+ Personas</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Notas Especiales (Opcional)</label>
+                            <textarea id="notes" name="notes" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Confirmar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tagline">Contáctanos</p>
+                <h2 class="section-title">Visítanos</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info-section">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Dirección</h3>
+                        <p>123 Calle Principal<br>Ciudad, Estado 12345<br>Estados Unidos</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Teléfono</h3>
+                        <p>+34 624703270</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>amadoufam24@gmail.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <h3>Horario</h3>
+                        <p>Lunes - Domingo<br>8:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <p>🗺️</p>
+                        <p>Mapa de Google Maps</p>
+                        <p class="map-note">(Integra tu API key de Google Maps aquí)</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-section">
+                <h3>Envíanos un Mensaje</h3>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Asunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Demas</h3>
+                    <p>El mejor restaurante para una experiencia culinaria inolvidable.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Yelp">⭐</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#stories">Historias</a></li>
+                        <li><a href="#contact">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 +34 624703270</p>
+                    <p>✉️ amadoufam24@gmail.com</p>
+                    <p>📍 123 Calle Principal, Ciudad</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horario</h4>
+                    <p>Lunes - Domingo</p>
+                    <p>8:00 AM - 9:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Demas Restaurant. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
